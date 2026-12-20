@@ -80,7 +80,7 @@ Tools that help websites create or validate `llms.txt` files for AI-readable web
 - [MultiLipi LLMS.txt Generator](https://multilipi.com/tools/llms-generator) - Free llms.txt generator for creating AI-readable website files for LLM and GEO visibility.
 - [LLMrefs LLMS.txt Generator](https://llmrefs.com/tools/llms-txt-generator) - Tool for generating llms.txt files for AI models and LLM discovery.
 - [Siftly Free GEO & AI SEO Tools](https://siftly.ai/free-tools) - Free tools for GEO and AI SEO workflows, including llms.txt generation.
-
+- [MoonLens SEO](https://seo.xylzy.top) ([GitHub](https://github.com/stemyk8-ops/sitepulse-agentic-seo)) - Free, open-source SEO & AI crawler readiness (GEO) auditor with 17 checks, 7-bot `robots.txt` matrix, and one-click `llms.txt` / `robots.txt` / JSON-LD generator.
 ---
 
 ## Schema & Structured Data Tools
